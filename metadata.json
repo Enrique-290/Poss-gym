@@ -1,0 +1,5 @@
+{
+  "name": "GymPOS - Punto de Venta para Gimnasios",
+  "description": "Sistema de punto de venta integral para gimnasios: gestión de miembros, ventas de productos y control de acceso.",
+  "requestFramePermissions": []
+}
